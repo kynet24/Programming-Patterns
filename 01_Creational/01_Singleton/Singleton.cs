@@ -10,6 +10,13 @@ bad1.Theme = "Dark";
 
 
 
+
+
+
+
+
+
+
 // --- 2. РЕШЕНИЕ (Паттерн Singleton) ---
 var good1 = GoodConfig.Instance;
 var good2 = GoodConfig.Instance;
@@ -19,6 +26,13 @@ good1.Theme = "Dark";
 // Console.WriteLine($"good1.Theme = {good1.Theme}");
 // Console.WriteLine($"good2.Theme = {good2.Theme}");
 // Console.WriteLine($"Один объект? {ReferenceEquals(good1, good2)}");
+
+
+
+
+
+
+
 
 
 
