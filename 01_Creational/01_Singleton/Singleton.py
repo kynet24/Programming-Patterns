@@ -7,10 +7,17 @@ bad1 = BadConfig()
 bad2 = BadConfig()
 bad1.theme = "Dark"
 
-# print("Без паттерна:")
-# print(f"bad1.theme = {bad1.theme}")
-# print(f"bad2.theme = {bad2.theme}")
-# print(f"Один объект? {bad1 is bad2}\n")
+print("Без паттерна:")
+print(f"bad1.theme = {bad1.theme}")
+print(f"bad2.theme = {bad2.theme}")
+print(f"Один объект? {bad1 is bad2}")
+
+
+
+
+
+
+
 
 
 
@@ -30,8 +37,7 @@ good1 = GoodConfig()
 good2 = GoodConfig()
 good1.theme = "Dark"
 
-# print("С паттерном Singleton:")
-# print(f"good1.theme = {good1.theme}")
-# print(f"good2.theme = {good2.theme}")
-# print(f"Один объект? {good1 is good2}")
-
+print("С паттерном Singleton:")
+print(f"good1.theme = {good1.theme}")
+print(f"good2.theme = {good2.theme}")
+print(f"Один объект? {good1 is good2}")
