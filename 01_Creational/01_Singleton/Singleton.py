@@ -1,10 +1,10 @@
 # --- 1. ПРОБЛЕМА (Обычный класс) ---
-class BadConfig:
+class BadClass:
     def __init__(self):
         self.theme = "Light"
 
-bad1 = BadConfig()
-bad2 = BadConfig()
+bad1 = BadClass()
+bad2 = BadClass()
 bad1.theme = "Dark"
 
 # print("Без паттерна:")
@@ -22,7 +22,7 @@ bad1.theme = "Dark"
 
 
 # --- 2. РЕШЕНИЕ (Паттерн Singleton) ---
-class GoodConfig:
+class GoodClass:
     _instance = None
 
     def __new__(cls):
@@ -33,8 +33,8 @@ class GoodConfig:
 
 
 
-good1 = GoodConfig()
-good2 = GoodConfig()
+good1 = GoodClass()
+good2 = GoodClass()
 good1.theme = "Dark"
 
 # print("С паттерном Singleton:")

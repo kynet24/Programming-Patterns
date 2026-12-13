@@ -1,6 +1,6 @@
 // --- 1. ПРОБЛЕМА (Обычный класс) ---
-var bad1 = new BadConfig();
-var bad2 = new BadConfig();
+var bad1 = new BadClass();
+var bad2 = new BadClass();
 bad1.Theme = "Dark";
 
 // Console.WriteLine("Без паттерна:");
@@ -18,8 +18,8 @@ bad1.Theme = "Dark";
 
 
 // --- 2. РЕШЕНИЕ (Паттерн Singleton) ---
-var good1 = GoodConfig.Instance;
-var good2 = GoodConfig.Instance;
+var good1 = GoodClass.Instance;
+var good2 = GoodClass.Instance;
 good1.Theme = "Dark";
 
 // Console.WriteLine("С паттерном Singleton:");
@@ -37,17 +37,17 @@ good1.Theme = "Dark";
 
 
 // --- Описания классов внизу того же файла ---
-class BadConfig
+class BadClass
 {
     public string Theme { get; set; } = "Light";
 }
 
-class GoodConfig
+class GoodClass
 {
-    private static GoodConfig? _instance;
-    public static GoodConfig Instance => _instance ??= new GoodConfig();
+    private static GoodClass? _instance;
+    public static GoodClass Instance => _instance ??= new GoodClass();
 
-    private GoodConfig() { }
+    private GoodClass() { }
     public string Theme { get; set; } = "Light";
 }
 
